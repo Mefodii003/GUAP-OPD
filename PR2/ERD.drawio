@@ -1,0 +1,898 @@
+<mxfile host="Electron" agent="ChatGPT" pages="2">
+  <diagram name="ERD 1 — Пользователи, счета и спортивные события" id="erd-catalog-collections">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="erd-bookie-main-entity-1" parent="1" style="swimlane;html=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=28;fillColor=#B5B5B5;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;align=center;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Comic Sans MS;fontSize=14;swimlaneLine=1;glass=0;" value="Пользователь" vertex="1">
+          <mxGeometry height="348" width="250" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-2" parent="erd-bookie-main-entity-1" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="user_id" vertex="1">
+          <mxGeometry height="32" width="250" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-3" connectable="0" parent="erd-bookie-main-field-2" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="PK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-4" parent="erd-bookie-main-entity-1" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="логин" vertex="1">
+          <mxGeometry height="32" width="250" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-5" connectable="0" parent="erd-bookie-main-field-4" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-6" parent="erd-bookie-main-entity-1" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="электронная почта" vertex="1">
+          <mxGeometry height="32" width="250" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-7" connectable="0" parent="erd-bookie-main-field-6" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-8" parent="erd-bookie-main-entity-1" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="хеш пароля" vertex="1">
+          <mxGeometry height="32" width="250" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-9" connectable="0" parent="erd-bookie-main-field-8" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-10" parent="erd-bookie-main-entity-1" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="ФИО пользователя" vertex="1">
+          <mxGeometry height="32" width="250" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-11" connectable="0" parent="erd-bookie-main-field-10" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-12" parent="erd-bookie-main-entity-1" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="дата рождения" vertex="1">
+          <mxGeometry height="32" width="250" y="188" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-13" connectable="0" parent="erd-bookie-main-field-12" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-14" parent="erd-bookie-main-entity-1" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="телефон" vertex="1">
+          <mxGeometry height="32" width="250" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-15" connectable="0" parent="erd-bookie-main-field-14" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-16" parent="erd-bookie-main-entity-1" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="роль пользователя" vertex="1">
+          <mxGeometry height="32" width="250" y="252" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-17" connectable="0" parent="erd-bookie-main-field-16" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-18" parent="erd-bookie-main-entity-1" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="статус учётной записи" vertex="1">
+          <mxGeometry height="32" width="250" y="284" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-19" connectable="0" parent="erd-bookie-main-field-18" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-20" parent="erd-bookie-main-entity-1" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="дата и время регистрации" vertex="1">
+          <mxGeometry height="32" width="250" y="316" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-21" connectable="0" parent="erd-bookie-main-field-20" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-entity-22" parent="1" style="swimlane;html=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=28;fillColor=#B5B5B5;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;align=center;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Comic Sans MS;fontSize=14;swimlaneLine=1;glass=0;" value="Проверка_личности" vertex="1">
+          <mxGeometry height="252" width="250" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-23" parent="erd-bookie-main-entity-22" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="verification_id" vertex="1">
+          <mxGeometry height="32" width="250" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-24" connectable="0" parent="erd-bookie-main-field-23" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="PK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-25" parent="erd-bookie-main-entity-22" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="user_id" vertex="1">
+          <mxGeometry height="32" width="250" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-26" connectable="0" parent="erd-bookie-main-field-25" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="FK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-27" parent="erd-bookie-main-entity-22" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="тип документа" vertex="1">
+          <mxGeometry height="32" width="250" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-28" connectable="0" parent="erd-bookie-main-field-27" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-29" parent="erd-bookie-main-entity-22" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="номер документа" vertex="1">
+          <mxGeometry height="32" width="250" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-30" connectable="0" parent="erd-bookie-main-field-29" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-31" parent="erd-bookie-main-entity-22" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="статус проверки" vertex="1">
+          <mxGeometry height="32" width="250" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-32" connectable="0" parent="erd-bookie-main-field-31" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-33" parent="erd-bookie-main-entity-22" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="дата отправки данных" vertex="1">
+          <mxGeometry height="32" width="250" y="188" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-34" connectable="0" parent="erd-bookie-main-field-33" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-35" parent="erd-bookie-main-entity-22" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="дата завершения проверки" vertex="1">
+          <mxGeometry height="32" width="250" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-36" connectable="0" parent="erd-bookie-main-field-35" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-entity-37" parent="1" style="swimlane;html=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=28;fillColor=#B5B5B5;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;align=center;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Comic Sans MS;fontSize=14;swimlaneLine=1;glass=0;" value="Счёт" vertex="1">
+          <mxGeometry height="252" width="250" x="380" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-38" parent="erd-bookie-main-entity-37" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="account_id" vertex="1">
+          <mxGeometry height="32" width="250" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-39" connectable="0" parent="erd-bookie-main-field-38" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="PK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-40" parent="erd-bookie-main-entity-37" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="user_id" vertex="1">
+          <mxGeometry height="32" width="250" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-41" connectable="0" parent="erd-bookie-main-field-40" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="FK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-42" parent="erd-bookie-main-entity-37" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="валюта счёта" vertex="1">
+          <mxGeometry height="32" width="250" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-43" connectable="0" parent="erd-bookie-main-field-42" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-44" parent="erd-bookie-main-entity-37" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="текущий баланс" vertex="1">
+          <mxGeometry height="32" width="250" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-45" connectable="0" parent="erd-bookie-main-field-44" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-46" parent="erd-bookie-main-entity-37" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="доступный баланс" vertex="1">
+          <mxGeometry height="32" width="250" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-47" connectable="0" parent="erd-bookie-main-field-46" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-48" parent="erd-bookie-main-entity-37" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="статус счёта" vertex="1">
+          <mxGeometry height="32" width="250" y="188" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-49" connectable="0" parent="erd-bookie-main-field-48" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-50" parent="erd-bookie-main-entity-37" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="дата открытия счёта" vertex="1">
+          <mxGeometry height="32" width="250" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-51" connectable="0" parent="erd-bookie-main-field-50" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-entity-52" parent="1" style="swimlane;html=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=28;fillColor=#B5B5B5;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;align=center;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Comic Sans MS;fontSize=14;swimlaneLine=1;glass=0;" value="Вид_спорта" vertex="1">
+          <mxGeometry height="220" width="250" x="740" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-53" parent="erd-bookie-main-entity-52" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="sport_id" vertex="1">
+          <mxGeometry height="32" width="250" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-54" connectable="0" parent="erd-bookie-main-field-53" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="PK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-55" parent="erd-bookie-main-entity-52" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="название вида спорта" vertex="1">
+          <mxGeometry height="32" width="250" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-56" connectable="0" parent="erd-bookie-main-field-55" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-57" parent="erd-bookie-main-entity-52" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="код вида спорта" vertex="1">
+          <mxGeometry height="32" width="250" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-58" connectable="0" parent="erd-bookie-main-field-57" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-59" parent="erd-bookie-main-entity-52" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="описание вида спорта" vertex="1">
+          <mxGeometry height="32" width="250" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-60" connectable="0" parent="erd-bookie-main-field-59" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-61" parent="erd-bookie-main-entity-52" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="признак активности" vertex="1">
+          <mxGeometry height="32" width="250" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-62" connectable="0" parent="erd-bookie-main-field-61" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-63" parent="erd-bookie-main-entity-52" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="дата добавления" vertex="1">
+          <mxGeometry height="32" width="250" y="188" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-64" connectable="0" parent="erd-bookie-main-field-63" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-entity-65" parent="1" style="swimlane;html=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=28;fillColor=#B5B5B5;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;align=center;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Comic Sans MS;fontSize=14;swimlaneLine=1;glass=0;" value="Турнир" vertex="1">
+          <mxGeometry height="124" width="250" x="390" y="656" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-66" parent="erd-bookie-main-entity-65" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="tournament_id" vertex="1">
+          <mxGeometry height="32" width="250" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-67" connectable="0" parent="erd-bookie-main-field-66" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="PK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-68" parent="erd-bookie-main-entity-65" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="название турнира" vertex="1">
+          <mxGeometry height="32" width="250" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-69" connectable="0" parent="erd-bookie-main-field-68" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-70" parent="erd-bookie-main-entity-65" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="описание турнира" vertex="1">
+          <mxGeometry height="32" width="250" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-71" connectable="0" parent="erd-bookie-main-field-70" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-entity-72" parent="1" style="swimlane;html=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=28;fillColor=#B5B5B5;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;align=center;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Comic Sans MS;fontSize=14;swimlaneLine=1;glass=0;" value="Спортивное_событие" vertex="1">
+          <mxGeometry height="316" width="250" x="400" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-73" parent="erd-bookie-main-entity-72" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="event_id" vertex="1">
+          <mxGeometry height="32" width="250" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-74" connectable="0" parent="erd-bookie-main-field-73" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="PK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-75" parent="erd-bookie-main-entity-72" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="sport_id" vertex="1">
+          <mxGeometry height="32" width="250" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-76" connectable="0" parent="erd-bookie-main-field-75" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="FK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-77" parent="erd-bookie-main-entity-72" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="tournament_id" vertex="1">
+          <mxGeometry height="32" width="250" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-78" connectable="0" parent="erd-bookie-main-field-77" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="FK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-79" parent="erd-bookie-main-entity-72" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="название события" vertex="1">
+          <mxGeometry height="32" width="250" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-80" connectable="0" parent="erd-bookie-main-field-79" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-81" parent="erd-bookie-main-entity-72" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="участники события" vertex="1">
+          <mxGeometry height="32" width="250" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-82" connectable="0" parent="erd-bookie-main-field-81" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-83" parent="erd-bookie-main-entity-72" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="дата и время начала" vertex="1">
+          <mxGeometry height="32" width="250" y="188" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-84" connectable="0" parent="erd-bookie-main-field-83" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-85" parent="erd-bookie-main-entity-72" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="статус события" vertex="1">
+          <mxGeometry height="32" width="250" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-86" connectable="0" parent="erd-bookie-main-field-85" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-87" parent="erd-bookie-main-entity-72" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="дата создания" vertex="1">
+          <mxGeometry height="32" width="250" y="252" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-88" connectable="0" parent="erd-bookie-main-field-87" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-89" parent="erd-bookie-main-entity-72" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="дата обновления" vertex="1">
+          <mxGeometry height="32" width="250" y="284" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-90" connectable="0" parent="erd-bookie-main-field-89" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-entity-91" parent="1" style="swimlane;html=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=28;fillColor=#B5B5B5;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;align=center;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Comic Sans MS;fontSize=14;swimlaneLine=1;glass=0;" value="Исход_события" vertex="1">
+          <mxGeometry height="256" width="250" x="730" y="524" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-92" parent="erd-bookie-main-entity-91" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="outcome_id" vertex="1">
+          <mxGeometry height="32" width="250" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-93" connectable="0" parent="erd-bookie-main-field-92" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="PK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-94" parent="erd-bookie-main-entity-91" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="event_id" vertex="1">
+          <mxGeometry height="32" width="250" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-95" connectable="0" parent="erd-bookie-main-field-94" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="FK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-96" parent="erd-bookie-main-entity-91" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="название исхода" vertex="1">
+          <mxGeometry height="32" width="250" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-97" connectable="0" parent="erd-bookie-main-field-96" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-98" parent="erd-bookie-main-entity-91" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="коэффициент" vertex="1">
+          <mxGeometry height="32" width="250" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-99" connectable="0" parent="erd-bookie-main-field-98" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-100" parent="erd-bookie-main-entity-91" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="статус исхода" vertex="1">
+          <mxGeometry height="32" width="250" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-101" connectable="0" parent="erd-bookie-main-field-100" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-102" parent="erd-bookie-main-entity-91" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="время последнего обновления" vertex="1">
+          <mxGeometry height="36" width="250" y="188" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-103" connectable="0" parent="erd-bookie-main-field-102" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="36" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-field-104" parent="erd-bookie-main-entity-91" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="внешний идентификатор" vertex="1">
+          <mxGeometry height="32" width="250" y="224" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-marker-105" connectable="0" parent="erd-bookie-main-field-104" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-edge-106" edge="1" parent="1" source="erd-bookie-main-field-25" style="endArrow=ERone;html=1;fontFamily=Comic Sans MS;fontSize=13;startArrow=ERmany;startFill=0;endFill=0;endSize=10;startSize=10;fontStyle=0;edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;" target="erd-bookie-main-field-2" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-20" y="456" />
+              <mxPoint x="-20" y="360" />
+              <mxPoint x="270" y="360" />
+              <mxPoint x="270" y="44" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="erd-bookie-main-edge-107" edge="1" parent="1" source="erd-bookie-main-field-40" style="endArrow=ERone;html=1;fontFamily=Comic Sans MS;fontSize=13;startArrow=ERmany;startFill=0;endFill=0;endSize=10;startSize=10;fontStyle=0;edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;" target="erd-bookie-main-field-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-edge-108" edge="1" parent="1" source="erd-bookie-main-field-75" style="endArrow=ERone;html=1;fontFamily=Comic Sans MS;fontSize=13;startArrow=ERmany;startFill=0;endFill=0;endSize=10;startSize=10;fontStyle=0;edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;" target="erd-bookie-main-field-53" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-main-edge-109" edge="1" parent="1" source="erd-bookie-main-field-77" style="endArrow=ERone;html=1;fontFamily=Comic Sans MS;fontSize=13;startArrow=ERmany;startFill=0;endFill=0;endSize=10;startSize=10;fontStyle=0;edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;" target="erd-bookie-main-field-66" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="370" y="408" />
+              <mxPoint x="370" y="630" />
+              <mxPoint x="660" y="630" />
+              <mxPoint x="660" y="700" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="erd-bookie-main-edge-110" edge="1" parent="1" source="erd-bookie-main-field-94" style="endArrow=ERone;html=1;fontFamily=Comic Sans MS;fontSize=13;startArrow=ERmany;startFill=0;endFill=0;endSize=10;startSize=10;fontStyle=0;edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;" target="erd-bookie-main-field-73" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="ERD 2 — Пари, ставки и финансовые операции" id="erd-activity-discussions">
+    <mxGraphModel dx="3422" dy="1126" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="erd-bookie-ops-entity-1" parent="1" style="swimlane;html=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=28;fillColor=#B5B5B5;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;align=center;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Comic Sans MS;fontSize=14;swimlaneLine=1;glass=0;" value="Пользователь" vertex="1">
+          <mxGeometry height="348" width="250" x="-10" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-2" parent="erd-bookie-ops-entity-1" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="user_id" vertex="1">
+          <mxGeometry height="32" width="250" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-3" connectable="0" parent="erd-bookie-ops-field-2" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="PK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-4" parent="erd-bookie-ops-entity-1" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="логин" vertex="1">
+          <mxGeometry height="32" width="250" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-5" connectable="0" parent="erd-bookie-ops-field-4" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-6" parent="erd-bookie-ops-entity-1" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="электронная почта" vertex="1">
+          <mxGeometry height="32" width="250" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-7" connectable="0" parent="erd-bookie-ops-field-6" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-8" parent="erd-bookie-ops-entity-1" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="хеш пароля" vertex="1">
+          <mxGeometry height="32" width="250" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-9" connectable="0" parent="erd-bookie-ops-field-8" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-10" parent="erd-bookie-ops-entity-1" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="ФИО пользователя" vertex="1">
+          <mxGeometry height="32" width="250" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-11" connectable="0" parent="erd-bookie-ops-field-10" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-12" parent="erd-bookie-ops-entity-1" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="дата рождения" vertex="1">
+          <mxGeometry height="32" width="250" y="188" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-13" connectable="0" parent="erd-bookie-ops-field-12" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-14" parent="erd-bookie-ops-entity-1" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="телефон" vertex="1">
+          <mxGeometry height="32" width="250" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-15" connectable="0" parent="erd-bookie-ops-field-14" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-16" parent="erd-bookie-ops-entity-1" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="роль пользователя" vertex="1">
+          <mxGeometry height="32" width="250" y="252" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-17" connectable="0" parent="erd-bookie-ops-field-16" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-18" parent="erd-bookie-ops-entity-1" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="статус учётной записи" vertex="1">
+          <mxGeometry height="32" width="250" y="284" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-19" connectable="0" parent="erd-bookie-ops-field-18" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-20" parent="erd-bookie-ops-entity-1" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="дата и время регистрации" vertex="1">
+          <mxGeometry height="32" width="250" y="316" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-21" connectable="0" parent="erd-bookie-ops-field-20" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-entity-22" parent="1" style="swimlane;html=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=28;fillColor=#B5B5B5;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;align=center;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Comic Sans MS;fontSize=14;swimlaneLine=1;glass=0;" value="Счёт" vertex="1">
+          <mxGeometry height="252" width="250" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-23" parent="erd-bookie-ops-entity-22" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="account_id" vertex="1">
+          <mxGeometry height="32" width="250" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-24" connectable="0" parent="erd-bookie-ops-field-23" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="PK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-25" parent="erd-bookie-ops-entity-22" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="user_id" vertex="1">
+          <mxGeometry height="32" width="250" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-26" connectable="0" parent="erd-bookie-ops-field-25" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="FK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-27" parent="erd-bookie-ops-entity-22" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="валюта счёта" vertex="1">
+          <mxGeometry height="32" width="250" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-28" connectable="0" parent="erd-bookie-ops-field-27" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-29" parent="erd-bookie-ops-entity-22" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="текущий баланс" vertex="1">
+          <mxGeometry height="32" width="250" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-30" connectable="0" parent="erd-bookie-ops-field-29" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-31" parent="erd-bookie-ops-entity-22" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="доступный баланс" vertex="1">
+          <mxGeometry height="32" width="250" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-32" connectable="0" parent="erd-bookie-ops-field-31" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-33" parent="erd-bookie-ops-entity-22" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="статус счёта" vertex="1">
+          <mxGeometry height="32" width="250" y="188" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-34" connectable="0" parent="erd-bookie-ops-field-33" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-35" parent="erd-bookie-ops-entity-22" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="дата открытия счёта" vertex="1">
+          <mxGeometry height="32" width="250" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-36" connectable="0" parent="erd-bookie-ops-field-35" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-entity-37" parent="1" style="swimlane;html=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=28;fillColor=#B5B5B5;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;align=center;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Comic Sans MS;fontSize=14;swimlaneLine=1;glass=0;" value="Спортивное_событие" vertex="1">
+          <mxGeometry height="316" width="250" y="664" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-38" parent="erd-bookie-ops-entity-37" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="event_id" vertex="1">
+          <mxGeometry height="32" width="250" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-39" connectable="0" parent="erd-bookie-ops-field-38" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="PK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-40" parent="erd-bookie-ops-entity-37" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="sport_id" vertex="1">
+          <mxGeometry height="32" width="250" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-41" connectable="0" parent="erd-bookie-ops-field-40" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="FK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-42" parent="erd-bookie-ops-entity-37" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="tournament_id" vertex="1">
+          <mxGeometry height="32" width="250" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-43" connectable="0" parent="erd-bookie-ops-field-42" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="FK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-44" parent="erd-bookie-ops-entity-37" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="название события" vertex="1">
+          <mxGeometry height="32" width="250" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-45" connectable="0" parent="erd-bookie-ops-field-44" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-46" parent="erd-bookie-ops-entity-37" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="участники события" vertex="1">
+          <mxGeometry height="32" width="250" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-47" connectable="0" parent="erd-bookie-ops-field-46" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-48" parent="erd-bookie-ops-entity-37" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="дата и время начала" vertex="1">
+          <mxGeometry height="32" width="250" y="188" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-49" connectable="0" parent="erd-bookie-ops-field-48" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-50" parent="erd-bookie-ops-entity-37" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="статус события" vertex="1">
+          <mxGeometry height="32" width="250" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-51" connectable="0" parent="erd-bookie-ops-field-50" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-52" parent="erd-bookie-ops-entity-37" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="дата создания" vertex="1">
+          <mxGeometry height="32" width="250" y="252" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-53" connectable="0" parent="erd-bookie-ops-field-52" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-54" parent="erd-bookie-ops-entity-37" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="дата обновления" vertex="1">
+          <mxGeometry height="32" width="250" y="284" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-55" connectable="0" parent="erd-bookie-ops-field-54" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-entity-56" parent="1" style="swimlane;html=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=28;fillColor=#B5B5B5;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;align=center;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Comic Sans MS;fontSize=14;swimlaneLine=1;glass=0;" value="Исход_события" vertex="1">
+          <mxGeometry height="256" width="250" x="10" y="1012" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-57" parent="erd-bookie-ops-entity-56" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="outcome_id" vertex="1">
+          <mxGeometry height="32" width="250" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-58" connectable="0" parent="erd-bookie-ops-field-57" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="PK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-59" parent="erd-bookie-ops-entity-56" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="event_id" vertex="1">
+          <mxGeometry height="32" width="250" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-60" connectable="0" parent="erd-bookie-ops-field-59" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="FK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-61" parent="erd-bookie-ops-entity-56" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="название исхода" vertex="1">
+          <mxGeometry height="32" width="250" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-62" connectable="0" parent="erd-bookie-ops-field-61" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-63" parent="erd-bookie-ops-entity-56" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="коэффициент" vertex="1">
+          <mxGeometry height="32" width="250" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-64" connectable="0" parent="erd-bookie-ops-field-63" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-65" parent="erd-bookie-ops-entity-56" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="статус исхода" vertex="1">
+          <mxGeometry height="32" width="250" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-66" connectable="0" parent="erd-bookie-ops-field-65" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-67" parent="erd-bookie-ops-entity-56" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="время последнего обновления" vertex="1">
+          <mxGeometry height="36" width="250" y="188" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-68" connectable="0" parent="erd-bookie-ops-field-67" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="36" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-69" parent="erd-bookie-ops-entity-56" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="внешний идентификатор" vertex="1">
+          <mxGeometry height="32" width="250" y="224" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-70" connectable="0" parent="erd-bookie-ops-field-69" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-entity-71" parent="1" style="swimlane;html=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=28;fillColor=#B5B5B5;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;align=center;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Comic Sans MS;fontSize=14;swimlaneLine=1;glass=0;" value="Пари" vertex="1">
+          <mxGeometry height="252" width="250" x="520" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-72" parent="erd-bookie-ops-entity-71" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="bet_id" vertex="1">
+          <mxGeometry height="32" width="250" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-73" connectable="0" parent="erd-bookie-ops-field-72" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="PK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-74" parent="erd-bookie-ops-entity-71" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="account_id" vertex="1">
+          <mxGeometry height="32" width="250" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-75" connectable="0" parent="erd-bookie-ops-field-74" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="FK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-76" parent="erd-bookie-ops-entity-71" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="тип пари" vertex="1">
+          <mxGeometry height="32" width="250" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-77" connectable="0" parent="erd-bookie-ops-field-76" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-78" parent="erd-bookie-ops-entity-71" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="общая сумма ставки" vertex="1">
+          <mxGeometry height="32" width="250" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-79" connectable="0" parent="erd-bookie-ops-field-78" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-80" parent="erd-bookie-ops-entity-71" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="потенциальный выигрыш" vertex="1">
+          <mxGeometry height="32" width="250" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-81" connectable="0" parent="erd-bookie-ops-field-80" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-82" parent="erd-bookie-ops-entity-71" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="статус пари" vertex="1">
+          <mxGeometry height="32" width="250" y="188" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-83" connectable="0" parent="erd-bookie-ops-field-82" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-84" parent="erd-bookie-ops-entity-71" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="дата и время размещения" vertex="1">
+          <mxGeometry height="32" width="250" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-85" connectable="0" parent="erd-bookie-ops-field-84" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-entity-86" parent="1" style="swimlane;html=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=28;fillColor=#B5B5B5;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;align=center;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Comic Sans MS;fontSize=14;swimlaneLine=1;glass=0;" value="Выбор_в_пари" vertex="1">
+          <mxGeometry height="224" width="250" x="520" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-87" parent="erd-bookie-ops-entity-86" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="bet_selection_id" vertex="1">
+          <mxGeometry height="32" width="250" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-88" connectable="0" parent="erd-bookie-ops-field-87" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="PK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-89" parent="erd-bookie-ops-entity-86" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="bet_id" vertex="1">
+          <mxGeometry height="32" width="250" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-90" connectable="0" parent="erd-bookie-ops-field-89" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="FK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-91" parent="erd-bookie-ops-entity-86" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="outcome_id" vertex="1">
+          <mxGeometry height="32" width="250" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-92" connectable="0" parent="erd-bookie-ops-field-91" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="FK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-93" parent="erd-bookie-ops-entity-86" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="коэффициент на момент ставки" vertex="1">
+          <mxGeometry height="36" width="250" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-94" connectable="0" parent="erd-bookie-ops-field-93" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="36" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-95" parent="erd-bookie-ops-entity-86" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="статус выбора" vertex="1">
+          <mxGeometry height="32" width="250" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-96" connectable="0" parent="erd-bookie-ops-field-95" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-97" parent="erd-bookie-ops-entity-86" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="дата добавления" vertex="1">
+          <mxGeometry height="32" width="250" y="192" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-98" connectable="0" parent="erd-bookie-ops-field-97" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-entity-99" parent="1" style="swimlane;html=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=28;fillColor=#B5B5B5;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;align=center;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Comic Sans MS;fontSize=14;swimlaneLine=1;glass=0;" value="Продажа_пари" vertex="1">
+          <mxGeometry height="252" width="250" x="530" y="664" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-100" parent="erd-bookie-ops-entity-99" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="bet_sale_id" vertex="1">
+          <mxGeometry height="32" width="250" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-101" connectable="0" parent="erd-bookie-ops-field-100" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="PK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-102" parent="erd-bookie-ops-entity-99" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="bet_id" vertex="1">
+          <mxGeometry height="32" width="250" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-103" connectable="0" parent="erd-bookie-ops-field-102" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="FK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-104" parent="erd-bookie-ops-entity-99" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="сумма продажи" vertex="1">
+          <mxGeometry height="32" width="250" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-105" connectable="0" parent="erd-bookie-ops-field-104" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-106" parent="erd-bookie-ops-entity-99" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="сумма возврата" vertex="1">
+          <mxGeometry height="32" width="250" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-107" connectable="0" parent="erd-bookie-ops-field-106" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-108" parent="erd-bookie-ops-entity-99" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="статус операции" vertex="1">
+          <mxGeometry height="32" width="250" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-109" connectable="0" parent="erd-bookie-ops-field-108" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-110" parent="erd-bookie-ops-entity-99" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="дата и время продажи" vertex="1">
+          <mxGeometry height="32" width="250" y="188" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-111" connectable="0" parent="erd-bookie-ops-field-110" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-112" parent="erd-bookie-ops-entity-99" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="причина продажи" vertex="1">
+          <mxGeometry height="32" width="250" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-113" connectable="0" parent="erd-bookie-ops-field-112" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-entity-114" parent="1" style="swimlane;html=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=28;fillColor=#B5B5B5;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;align=center;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Comic Sans MS;fontSize=14;swimlaneLine=1;glass=0;" value="Возврат_по_ставке" vertex="1">
+          <mxGeometry height="220" width="250" x="1050" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-115" parent="erd-bookie-ops-entity-114" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="refund_id" vertex="1">
+          <mxGeometry height="32" width="250" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-116" connectable="0" parent="erd-bookie-ops-field-115" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="PK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-117" parent="erd-bookie-ops-entity-114" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="bet_id" vertex="1">
+          <mxGeometry height="32" width="250" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-118" connectable="0" parent="erd-bookie-ops-field-117" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="FK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-119" parent="erd-bookie-ops-entity-114" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="event_id" vertex="1">
+          <mxGeometry height="32" width="250" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-120" connectable="0" parent="erd-bookie-ops-field-119" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="FK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-121" parent="erd-bookie-ops-entity-114" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="сумма возврата" vertex="1">
+          <mxGeometry height="32" width="250" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-122" connectable="0" parent="erd-bookie-ops-field-121" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-123" parent="erd-bookie-ops-entity-114" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="причина возврата" vertex="1">
+          <mxGeometry height="32" width="250" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-124" connectable="0" parent="erd-bookie-ops-field-123" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-125" parent="erd-bookie-ops-entity-114" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="дата и время возврата" vertex="1">
+          <mxGeometry height="32" width="250" y="188" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-126" connectable="0" parent="erd-bookie-ops-field-125" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-entity-127" parent="1" style="swimlane;html=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=28;fillColor=#B5B5B5;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;align=center;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Comic Sans MS;fontSize=14;swimlaneLine=1;glass=0;" value="Транзакция_счёта" vertex="1">
+          <mxGeometry height="220" width="250" x="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-128" parent="erd-bookie-ops-entity-127" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="transaction_id" vertex="1">
+          <mxGeometry height="32" width="250" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-129" connectable="0" parent="erd-bookie-ops-field-128" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="PK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-130" parent="erd-bookie-ops-entity-127" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="account_id" vertex="1">
+          <mxGeometry height="32" width="250" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-131" connectable="0" parent="erd-bookie-ops-field-130" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="FK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-132" parent="erd-bookie-ops-entity-127" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="bet_id" vertex="1">
+          <mxGeometry height="32" width="250" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-133" connectable="0" parent="erd-bookie-ops-field-132" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="FK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-134" parent="erd-bookie-ops-entity-127" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="тип операции" vertex="1">
+          <mxGeometry height="32" width="250" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-135" connectable="0" parent="erd-bookie-ops-field-134" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-136" parent="erd-bookie-ops-entity-127" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="сумма операции" vertex="1">
+          <mxGeometry height="32" width="250" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-137" connectable="0" parent="erd-bookie-ops-field-136" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-138" parent="erd-bookie-ops-entity-127" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="дата и время операции" vertex="1">
+          <mxGeometry height="32" width="250" y="188" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-139" connectable="0" parent="erd-bookie-ops-field-138" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-entity-140" parent="1" style="swimlane;html=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=28;fillColor=#B5B5B5;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;align=center;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Comic Sans MS;fontSize=14;swimlaneLine=1;glass=0;" value="Результат_события" vertex="1">
+          <mxGeometry height="224" width="250" x="1050" y="664" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-141" parent="erd-bookie-ops-entity-140" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="result_id" vertex="1">
+          <mxGeometry height="32" width="250" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-142" connectable="0" parent="erd-bookie-ops-field-141" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="PK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-143" parent="erd-bookie-ops-entity-140" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="event_id" vertex="1">
+          <mxGeometry height="32" width="250" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-144" connectable="0" parent="erd-bookie-ops-field-143" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="FK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-145" parent="erd-bookie-ops-entity-140" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="moderator_id" vertex="1">
+          <mxGeometry height="32" width="250" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-146" connectable="0" parent="erd-bookie-ops-field-145" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="FK" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-147" parent="erd-bookie-ops-entity-140" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="итоговый результат" vertex="1">
+          <mxGeometry height="32" width="250" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-148" connectable="0" parent="erd-bookie-ops-field-147" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-149" parent="erd-bookie-ops-entity-140" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="статус подтверждения" vertex="1">
+          <mxGeometry height="32" width="250" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-150" connectable="0" parent="erd-bookie-ops-field-149" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="32" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-field-151" parent="erd-bookie-ops-entity-140" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;html=1;align=left;verticalAlign=middle;fillColor=none;spacingLeft=58;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;dropTarget=0;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="дата и время фиксации результата" vertex="1">
+          <mxGeometry height="36" width="250" y="188" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-marker-152" connectable="0" parent="erd-bookie-ops-field-151" style="shape=partialRectangle;top=0;left=0;bottom=0;html=1;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[];portConstraint=eastwest;part=1;fontFamily=Comic Sans MS;fontStyle=0;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="36" width="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-edge-153" edge="1" parent="1" source="erd-bookie-ops-field-25" style="endArrow=ERone;html=1;fontFamily=Comic Sans MS;fontSize=13;startArrow=ERmany;startFill=0;endFill=0;endSize=10;startSize=10;fontStyle=0;edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;" target="erd-bookie-ops-field-2" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="456" />
+              <mxPoint x="280" y="44" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="erd-bookie-ops-edge-154" edge="1" parent="1" source="erd-bookie-ops-field-74" style="endArrow=ERone;html=1;fontFamily=Comic Sans MS;fontSize=13;startArrow=ERmany;startFill=0;endFill=0;endSize=10;startSize=10;fontStyle=0;edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;" target="erd-bookie-ops-field-23" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-edge-155" edge="1" parent="1" source="erd-bookie-ops-field-89" style="endArrow=ERone;html=1;fontFamily=Comic Sans MS;fontSize=13;startArrow=ERmany;startFill=0;endFill=0;endSize=10;startSize=10;fontStyle=0;edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;" target="erd-bookie-ops-field-72" value="">
+          <mxGeometry relative="1" x="-0.0748" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="456" />
+              <mxPoint x="500" y="350" />
+              <mxPoint x="820" y="350" />
+              <mxPoint x="820" y="44" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="erd-bookie-ops-edge-156" edge="1" parent="1" source="erd-bookie-ops-field-91" style="endArrow=ERone;html=1;fontFamily=Comic Sans MS;fontSize=13;startArrow=ERmany;startFill=0;endFill=0;endSize=10;startSize=10;fontStyle=0;edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;" target="erd-bookie-ops-field-57" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-edge-157" edge="1" parent="1" source="erd-bookie-ops-field-102" style="endArrow=ERone;html=1;fontFamily=Comic Sans MS;fontSize=13;startArrow=ERmany;startFill=0;endFill=0;endSize=10;startSize=10;fontStyle=0;edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;" target="erd-bookie-ops-field-72" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="510" y="740" />
+              <mxPoint x="510" y="360" />
+              <mxPoint x="790" y="360" />
+              <mxPoint x="790" y="44" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="erd-bookie-ops-edge-158" edge="1" parent="1" source="erd-bookie-ops-field-117" style="endArrow=ERone;html=1;fontFamily=Comic Sans MS;fontSize=13;startArrow=ERmany;startFill=0;endFill=0;endSize=10;startSize=10;fontStyle=0;edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;" target="erd-bookie-ops-field-72" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-edge-159" edge="1" parent="1" source="erd-bookie-ops-field-119" style="endArrow=ERone;html=1;fontFamily=Comic Sans MS;fontSize=13;startArrow=ERmany;startFill=0;endFill=0;endSize=10;startSize=10;fontStyle=0;edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="erd-bookie-ops-field-38" value="">
+          <mxGeometry relative="1" x="-0.1235" as="geometry">
+            <Array as="points">
+              <mxPoint x="1030" y="488" />
+              <mxPoint x="1030" y="620" />
+              <mxPoint x="280" y="620" />
+              <mxPoint x="280" y="708" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="erd-bookie-ops-edge-160" edge="1" parent="1" source="erd-bookie-ops-field-130" style="endArrow=ERone;html=1;fontFamily=Comic Sans MS;fontSize=13;startArrow=ERmany;startFill=0;endFill=0;endSize=10;startSize=10;fontStyle=0;edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;" target="erd-bookie-ops-field-23" value="">
+          <mxGeometry relative="1" x="0.0967" as="geometry">
+            <Array as="points">
+              <mxPoint x="850" y="76" />
+              <mxPoint x="850" y="340" />
+              <mxPoint x="310" y="340" />
+              <mxPoint x="310" y="424" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="erd-bookie-ops-edge-161" edge="1" parent="1" source="erd-bookie-ops-field-132" style="endArrow=ERone;html=1;fontFamily=Comic Sans MS;fontSize=13;startArrow=ERmany;startFill=0;endFill=0;endSize=10;startSize=10;fontStyle=0;edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;" target="erd-bookie-ops-field-72" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="erd-bookie-ops-edge-162" edge="1" parent="1" source="erd-bookie-ops-field-143" style="endArrow=ERone;html=1;fontFamily=Comic Sans MS;fontSize=13;startArrow=ERmany;startFill=0;endFill=0;endSize=10;startSize=10;fontStyle=0;edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;" target="erd-bookie-ops-field-38" value="">
+          <mxGeometry relative="1" x="-0.1116" as="geometry">
+            <Array as="points">
+              <mxPoint x="1030" y="740" />
+              <mxPoint x="1030" y="640" />
+              <mxPoint x="460" y="640" />
+              <mxPoint x="460" y="708" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="erd-bookie-ops-edge-163" edge="1" parent="1" source="erd-bookie-ops-field-145" style="endArrow=ERone;html=1;fontFamily=Comic Sans MS;fontSize=13;startArrow=ERmany;startFill=0;endFill=0;endSize=10;startSize=10;fontStyle=0;edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;" target="erd-bookie-ops-field-2" value="">
+          <mxGeometry relative="1" x="-0.0702" as="geometry">
+            <Array as="points">
+              <mxPoint x="1000" y="772" />
+              <mxPoint x="1000" y="650" />
+              <mxPoint x="310" y="650" />
+              <mxPoint x="310" y="44" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
